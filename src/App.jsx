@@ -1,119 +1,62 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import heroImg from './assets/hero.png'
 import './App.css'
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
     <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
-          </p>
-        </div>
-        <button
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
-
-      <div className="ticks"></div>
-
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
+      <section id="hero">
+        <div className="hero-content">
+          <h1>Kacper</h1>
+          <p className="hero-subtitle">Creative Developer & Designer</p>
+          <p className="hero-description">Building beautiful and functional digital experiences</p>
+          <div className="hero-cta">
+            <a href="#about" className="cta-button">Learn about me</a>
+            <a href="mailto:hello@example.com" className="cta-button secondary">Get in touch</a>
+          </div>
         </div>
       </section>
 
-      <div className="ticks"></div>
-      <section id="spacer"></section>
+      <section id="about">
+        <div className="about-container">
+          <h2>About Me</h2>
+          <div className="about-content">
+            <div className="about-text">
+              <p>
+                I'm a passionate developer with a keen eye for design. I specialize in creating modern web applications that are not only beautiful but also highly functional and user-friendly.
+              </p>
+              <p>
+                With expertise in front-end development, I love working with React, JavaScript, and modern CSS. I believe in writing clean, maintainable code and delivering exceptional user experiences.
+              </p>
+              <p>
+                When I'm not coding, you'll find me exploring new design trends, contributing to open-source projects, or sharing knowledge with the developer community.
+              </p>
+            </div>
+            <div className="about-highlights">
+              <div className="highlight-item">
+                <h3>Specialties</h3>
+                <ul>
+                  <li>Front-end Development</li>
+                  <li>UI/UX Design</li>
+                  <li>React & JavaScript</li>
+                  <li>Web Performance</li>
+                </ul>
+              </div>
+              <div className="highlight-item">
+                <h3>Connect</h3>
+                <ul>
+                  <li><a href="https://github.com" target="_blank">GitHub</a></li>
+                  <li><a href="https://linkedin.com" target="_blank">LinkedIn</a></li>
+                  <li><a href="https://twitter.com" target="_blank">Twitter</a></li>
+                  <li><a href="mailto:hello@example.com">Email</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer className="portfolio-footer">
+        <p>&copy; 2024 Kacper. All rights reserved.</p>
+      </footer>
     </>
   )
 }
